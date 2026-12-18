@@ -9,6 +9,11 @@ include:
     cmake-args: -DCONFIG_ZMK_DISPLAY_STATUS_SCREEN_CUSTOM=y -DCONFIG_G0N_SCREEN_BATT=y -DCONFIG_ZMK_DISPLAY_BLANK_ON_IDLE=y
     artifact-name: g0n_sofle_left
   - board: nice_nano_v2
+    shield: eyelash_sofle_peripheral_left
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_ZMK_DISPLAY_STATUS_SCREEN_CUSTOM=y -DCONFIG_G0N_SCREEN_BATT=y -DCONFIG_ZMK_DISPLAY_BLANK_ON_IDLE=y -DCONFIG_ZMK_LOG_LEVEL_DBG=y
+    artifact-name: g0n_sofle_left_log
+  - board: nice_nano_v2
     shield: eyelash_sofle_peripheral_right
     cmake-args: -DCONFIG_ZMK_DISPLAY_STATUS_SCREEN_CUSTOM=y -DCONFIG_G0N_SCREEN_GLITCH=y -DCONFIG_ZMK_DISPLAY_BLANK_ON_IDLE=y
     artifact-name: g0n_sofle_right
