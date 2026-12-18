@@ -96,7 +96,7 @@ layers:
   - '~'
   - RGB HUD
   - RGB HUI
-  - {t: '$$mdi:transfer$$', type: trans}
+  - RGB EFS CMD 0
   - '&mkp MB5'
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - PG DN
@@ -108,8 +108,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - RGB OFF
   - RGB ON
-  - RGB EFF
-  - RGB EFR
+  - RGB EFS CMD 3
+  - RGB EFS CMD 2
   - RGB SPI
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
   - RGB BRI
